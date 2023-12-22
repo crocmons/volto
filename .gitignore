@@ -21,7 +21,6 @@ build
 !.yarn/versions
 
 # Other
-.vscode
 /cache
 .yarn/
 .DS_Store
@@ -78,7 +77,6 @@ cypress/screenshots
 /styles/Microsoft
 
 # Local environment setup
-.env
 public/critical.css
 
 # Sphinx and MyST
@@ -90,3 +88,4 @@ docs/source/news
 .turbo
 .parcel-cache/
 tsconfig.tsbuildinfo
+config.bat

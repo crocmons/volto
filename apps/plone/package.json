@@ -4,8 +4,8 @@
   "license": "MIT",
   "version": "1.0.0",
   "scripts": {
-    "start": "razzle start",
-    "build": "razzle build --noninteractive",
+    "start": "node init && razzle start",
+    "build": "node init && razzle build --noninteractive",
     "lint": "./node_modules/eslint/bin/eslint.js --max-warnings=0 'src/**/*.{js,jsx,ts,tsx}'",
     "lint:fix": "./node_modules/eslint/bin/eslint.js --fix 'src/**/*.{js,jsx,ts,tsx}'",
     "lint:ci": "./node_modules/eslint/bin/eslint.js --max-warnings=0 -f checkstyle 'src/**/*.{js,jsx,ts,tsx}' > eslint.xml",
@@ -19,10 +19,10 @@
     "typecheck": "tsc --project tsconfig.json --noEmit",
     "cypress:open": "make test-acceptance",
     "cypress:run": "test-acceptance-headless",
-    "start:prod": "NODE_ENV=production node build/server.js",
+    "start:prod": "node init && NODE_ENV=production node build/server.js",
     "i18n": "rm -rf build/messages && NODE_ENV=production i18n",
     "storybook": "start-storybook -p 6006",
-    "build-storybook": "build-storybook"
+    "build-storybook": "node init && build-storybook"
   },
   "workspaces": [
     "src/addons/volto-volto-project"

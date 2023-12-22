@@ -56,7 +56,7 @@
   ],
   "scripts": {
     "vbuild": "vite build",
-    "build": "tsup",
+    "build": "node init && tsup",
     "test": "node testRunner.js",
     "vitest": "vitest",
     "check-ts": "tsc --project tsconfig.json",

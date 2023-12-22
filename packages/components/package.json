@@ -46,7 +46,7 @@
     "react-query"
   ],
   "scripts": {
-    "build": "parcel build",
+    "build": "node init && parcel build",
     "check-ts": "tsc --project tsconfig.json",
     "test": "vitest --no-threads --passWithNoTests",
     "coverage": "vitest run --coverage --no-threads",
@@ -63,7 +63,7 @@
     "release-major-alpha": "release-it major --preRelease=alpha",
     "release-alpha": "release-it --preRelease=alpha",
     "storybook": "storybook dev -p 6006",
-    "build-storybook": "storybook build"
+    "build-storybook": "node init && storybook build"
   },
   "publishConfig": {
     "access": "public"
